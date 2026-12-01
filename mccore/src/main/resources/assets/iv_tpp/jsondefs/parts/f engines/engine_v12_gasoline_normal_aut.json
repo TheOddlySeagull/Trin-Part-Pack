@@ -1,34 +1,34 @@
 {
   "generic": {
     "type": "engine_car",
+    "canBePlacedOnGround": true,
     "width": 0.75,
-    "height": 0.75,
-    "canBePlacedOnGround": true
+    "height": 0.75
   },
   "engine": {
     "type": "normal",
     "isAutomatic": true,
     "starterPower": 45,
-    "shiftSpeed": 20,
-    "clutchTime": 10,
-    "revResistance": 7,
-    "maxRPM": 9000,
-    "maxSafeRPM": 6500,
-    "idleRPM": 750,
+    "shiftSpeed": 15,
+    "clutchTime": 0,
+    "revResistance": 8,
+    "maxRPM": 7200,
+    "maxSafeRPM": 6000,
+    "idleRPM": 700,
     "startRPM": 600,
-    "revlimitRPM": 6200,
-    "revlimitBounce": 4,
+    "revlimitRPM": 5800,
+    "revlimitBounce": 5,
     "stallRPM": 400,
     "engineWinddownRate": 100,
     "heatingCoefficient": 0.8,
     "coolingCoefficient": 1.1,
     "engineWearFactor": 1.0,
-    "fuelConsumption": 0.85,
-    "gearRatios": [-4.0,0.0,3.5,2.0,1.3,1.0,0.75],
-    "upShiftRPM": [0,0,5500,5300,5100,4900,4000],
-    "downShiftRPM": [0,0,3000,2900,2800,2700,2600],
+    "fuelConsumption": 0.75,
+    "gearRatios": [-3.0, 0.0, 3.0, 2.0, 1.3, 0.8],
+    "upShiftRPM": [0, 0, 4800, 4700, 4600, 4600],
+    "downShiftRPM": [0, 0, 1600, 1800, 1900, 1800],
     "fuelType": "gasoline",
-    "superchargerFuelConsumption": 0.4,
+    "superchargerFuelConsumption": 0.35,
     "superchargerEfficiency": 1.0
   },
   "definitions": [
@@ -50,11 +50,19 @@
           {
             "animationType": "visibility",
             "variable": "engine_backfired",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
         ],
-        "forceSound": true
+        "forceSound": true,
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       },
       {
         "name": "iv_tpp:engine_badshift",
@@ -62,6 +70,7 @@
           {
             "animationType": "visibility",
             "variable": "engine_badshift",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
@@ -71,6 +80,9 @@
             "animationType": "translation",
             "variable": "engine_badshift",
             "axis": [0.0,0.5,0.0],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0,
             "duration": 20
           }
         ],
@@ -79,9 +91,18 @@
             "animationType": "translation",
             "variable": "speed",
             "axis": [0.0,0.05,0.0],
-            "offset": 0.2
+            "offset": 0.2,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
-        ]
+        ],
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       },
       {
         "name": "iv_tpp:engine_cranking_4",
@@ -89,6 +110,7 @@
           {
             "animationType": "visibility",
             "variable": "engine_starter",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
@@ -98,6 +120,7 @@
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
             "axis": [0.0,0.35,0.0],
+            "offset": 0.0,
             "clampMin": 0.35,
             "clampMax": 0.35
           }
@@ -107,10 +130,19 @@
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
             "axis": [0.0,6.0,0.0],
+            "offset": 0.0,
+            "clampMin": 0.0,
             "clampMax": 1.0
           }
         ],
-        "looping": true
+        "looping": true,
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       },
       {
         "name": "iv_tpp:engine_v12_idle",
@@ -118,6 +150,7 @@
           {
             "animationType": "visibility",
             "variable": "engine_powered",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
@@ -127,17 +160,29 @@
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
             "axis": [0.0,-1.0,0.0],
-            "offset": 0.5
+            "offset": 0.5,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
         ],
         "pitchAnimations": [
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,4.0,0.0]
+            "axis": [0.0,4.0,0.0],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
         ],
-        "looping": true
+        "looping": true,
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       },
       {
         "name": "iv_tpp:engine_v12_rev",
@@ -145,6 +190,7 @@
           {
             "animationType": "visibility",
             "variable": "engine_powered",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
@@ -153,17 +199,30 @@
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,1.0,0.0]
+            "axis": [0.0,1.0,0.0],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
         ],
         "pitchAnimations": [
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,0.8,0.0]
+            "axis": [0.0,0.8,0.0],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
         ],
-        "looping": true
+        "looping": true,
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       },
       {
         "name": "iv_tpp:engine_v12_force",
@@ -171,6 +230,7 @@
           {
             "animationType": "visibility",
             "variable": "engine_powered",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
@@ -180,17 +240,25 @@
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
             "axis": [0.0,0.7,0.0],
-            "offset": -0.3
+            "offset": -0.3,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           },
           {
             "animationType": "translation",
             "variable": "throttle",
-            "axis": [0.0,0.6,0.0]
+            "axis": [0.0,0.6,0.0],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           },
           {
             "animationType": "translation",
             "variable": "engine_starting",
             "axis": [0.0,1.5,0.0],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0,
             "duration": 5,
             "reverseDelay": 10
           },
@@ -198,6 +266,9 @@
             "animationType": "translation",
             "variable": "engine_clutch_upshift",
             "axis": [0.0,-0.7,0.0],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0,
             "duration": 2
           }
         ],
@@ -205,22 +276,36 @@
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,0.8,0.0]
+            "axis": [0.0,0.8,0.0],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
         ],
-        "looping": true
+        "looping": true,
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       }
     ],
     "particles": [
       {
         "type": "smoke",
         "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
         "quantity": 1,
+        "hitboxSize": 0.2,
         "color": "000000",
         "activeAnimations": [
           {
             "animationType": "visibility",
             "variable": "engine_temp",
+            "offset": 0.0,
             "clampMin": 115.556,
             "clampMax": 999.0
           }
@@ -229,53 +314,19 @@
       {
         "type": "smoke",
         "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
         "quantity": 1,
-        "scale": 2.5,
+        "scale": [0.5000000074505806,0.5000000074505806,0.5000000074505806],
+        "hitboxSize": 0.2,
         "color": "000000",
         "activeAnimations": [
           {
             "animationType": "visibility",
             "variable": "engine_temp",
+            "offset": 0.0,
             "clampMin": 121.111,
             "clampMax": 999.0
-          }
-        ]
-      },
-      {
-        "type": "drip",
-        "quantity": 1,
-        "color": "000000",
-        "activeAnimations": [
-          {
-            "animationType": "visibility",
-            "variable": "engine_oilleak",
-            "clampMin": 1.0,
-            "clampMax": 1.0
-          },
-          {
-            "animationType": "visibility",
-            "variable": "cycle_10_20",
-            "clampMin": 1.0,
-            "clampMax": 1.0
-          }
-        ]
-      },
-      {
-        "type": "drip",
-        "quantity": 1,
-        "color": "FF0000",
-        "activeAnimations": [
-          {
-            "animationType": "visibility",
-            "variable": "engine_fuelleak",
-            "clampMin": 1.0,
-            "clampMax": 1.0
-          },
-          {
-            "animationType": "visibility",
-            "variable": "cycle_10_20",
-            "clampMin": 1.0,
-            "clampMax": 1.0
           }
         ]
       }
@@ -286,10 +337,19 @@
     "name": "Trin V-12 TXS Engine, gasoline automatic",
     "health": 100,
     "materialLists": [
-      ["minecraft:dye:12:2","minecraft:piston:0:12","minecraft:iron_ingot:0:24"]
+      [
+        "minecraft:dye:12:2",
+        "minecraft:piston:0:12",
+        "minecraft:iron_ingot:0:24"
+      ]
     ],
     "repairMaterialLists": [
-      ["minecraft:piston:0:12","minecraft:iron_ingot:0:12"]
-    ]
+      [
+        "minecraft:piston:0:12",
+        "minecraft:iron_ingot:0:12"
+      ]
+    ],
+    "radarWidth": 0.0,
+    "radarRange": 0.0
   }
 }
