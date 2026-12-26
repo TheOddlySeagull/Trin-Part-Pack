@@ -15,6 +15,12 @@
       ]
     },
     {
+      "subName": "_tan",
+      "extraMaterials": [
+        "minecraft:dye:11:1"
+      ]
+    },
+    {
       "subName": "_black",
       "extraMaterials": [
         "minecraft:dye:0:1"
