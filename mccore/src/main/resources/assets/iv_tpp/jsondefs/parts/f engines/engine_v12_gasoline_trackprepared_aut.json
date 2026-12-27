@@ -208,7 +208,7 @@
         "spawningOrientation": "entity",
         "renderingOrientation": "player",
         "quantity": 1,
-        "scale": [0.5000000074505806,0.5000000074505806,0.5000000074505806],
+        "scale": 0.5,
         "hitboxSize": 0.2,
         "color": "000000",
         "activeAnimations": [
