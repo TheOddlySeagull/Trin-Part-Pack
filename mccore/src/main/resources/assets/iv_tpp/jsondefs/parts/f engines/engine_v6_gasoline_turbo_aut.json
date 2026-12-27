@@ -10,7 +10,7 @@
     "isAutomatic": true,
     "starterPower": 45,
     "shiftSpeed": 2,
-    "clutchTime": 5,
+    "clutchTime": 0,
     "revResistance": 2,
     "maxRPM": 12050,
     "maxSafeRPM": 7750,
@@ -485,11 +485,7 @@
         "spawningOrientation": "entity",
         "renderingOrientation": "player",
         "quantity": 1,
-        "scale": [
-          0.5000000074505806,
-          0.5000000074505806,
-          0.5000000074505806
-        ],
+        "scale": 0.5,
         "hitboxSize": 0.2,
         "color": "000000",
         "activeAnimations": [
