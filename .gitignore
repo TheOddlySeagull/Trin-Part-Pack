@@ -44,3 +44,7 @@ out/
 # *_s.png
 .vscode/settings.json
 my_own_readme.md
+
+# Shared compiler transient item preparation manifests
+/.item_png_move_manifest.json
+/.item_model_manifest.json
