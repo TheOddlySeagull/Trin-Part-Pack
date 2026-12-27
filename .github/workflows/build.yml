@@ -65,6 +65,18 @@ jobs:
           fi
           python utils/compile.py "${args[@]}"
 
+      - name: Generate release compatibility metadata
+        run: python utils/release_metadata.py
+
+      - name: Upload release compatibility metadata
+        uses: actions/upload-artifact@v4
+        with:
+          name: Trin-Part-Pack-release-compatibility
+          path: |
+            out/release-compatibility.json
+            out/release-compatibility.md
+          if-no-files-found: error
+
       - name: Upload JAR artifacts
         uses: actions/upload-artifact@v4
         with:
@@ -105,7 +117,9 @@ jobs:
           draft: false
           prerelease: false
           generate_release_notes: true
+          body_path: out/release-compatibility.md
           files: |
             out/*.jar
+            out/release-compatibility.json
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

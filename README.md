@@ -14,7 +14,10 @@ Immersive Vehicles (MTS/IV) parts pack providing engines, wheels, seats, crates,
 The Trin Part Pack supplies the reusable parts required by Trin vehicle and content packs. Many Trin vehicles won’t spawn without this pack installed.
 
 - Required by: Trin Civil Pack, others
-- MC versions targeted: 1.12.2, 1.16.5, and 1.20.1
+- Build targets: 1.12.2, 1.16.5, and 1.20.1.
+- Supported Minecraft versions and mod loaders are recorded in the shared
+  `utils/release_compatibility.json` mapping in the pinned submodule.
+  Use the JAR corresponding to the build target in that mapping.
 
 ## Download
 
@@ -74,7 +77,11 @@ build failures. Do not edit the assets during compilation.
 
 CI:
 - GitHub Actions checks out the pinned submodule, builds on push/PR, uploads
-  artifacts for all three versions, and publishes releases on version tags.
+  artifacts for all three targets, and publishes releases on version tags.
+- Each build also generates release compatibility metadata from the actual
+  JAR filenames. GitHub Releases include the compatibility table in the
+  release notes and attach `release-compatibility.json` for use when publishing
+  the same three JARs to CurseForge and Modrinth. External uploads remain manual.
 - Tagged builds embed the tag version in all Forge and NeoForge metadata files.
   Non-tag and local builds use `global_version`, unless
   `--release-version <version>` is supplied to the shared compiler.
