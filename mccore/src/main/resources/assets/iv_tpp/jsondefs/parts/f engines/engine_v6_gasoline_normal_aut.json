@@ -1,31 +1,53 @@
 {
   "generic": {
     "type": "engine_car",
+    "canBePlacedOnGround": true,
     "width": 0.75,
-    "height": 0.75,
-    "canBePlacedOnGround": true
+    "height": 0.75
   },
   "engine": {
     "type": "normal",
     "isAutomatic": true,
     "starterPower": 45,
-    "shiftSpeed": 20,
+    "shiftSpeed": 15,
+    "clutchTime": 0,
     "revResistance": 7,
-    "maxRPM": 7050,
-    "maxSafeRPM": 6550,
-    "idleRPM": 750,
+    "maxRPM": 6000,
+    "maxSafeRPM": 5100,
+    "idleRPM": 700,
     "startRPM": 600,
-    "revlimitRPM": 6250,
+    "revlimitRPM": 4900,
     "revlimitBounce": 4,
     "stallRPM": 400,
     "engineWinddownRate": 100,
     "heatingCoefficient": 0.8,
     "coolingCoefficient": 1.1,
     "engineWearFactor": 1.0,
-    "fuelConsumption": 0.3,
-    "gearRatios": [-4.0,0.0,3.0,1.8,1.4,1.0,0.75],
-    "upShiftRPM": [0,0,5400,5200,5000,5000,4100],
-    "downShiftRPM": [0,0,3000,3000,3000,3000,3000],
+    "fuelConsumption": 0.30,
+    "gearRatios": [
+      -3.0,
+      0.0,
+      2.65,
+      1.70,
+      1.15,
+      0.85
+    ],
+    "upShiftRPM": [
+      0,
+      0,
+      4300,
+      4200,
+      4100,
+      4100
+    ],
+    "downShiftRPM": [
+      0,
+      0,
+      1500,
+      1900,
+      2100,
+      2100
+    ],
     "fuelType": "gasoline",
     "superchargerFuelConsumption": 0.25,
     "superchargerEfficiency": 1.0
@@ -49,11 +71,19 @@
           {
             "animationType": "visibility",
             "variable": "engine_backfired",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
         ],
-        "forceSound": true
+        "forceSound": true,
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       },
       {
         "name": "iv_tpp:engine_badshift",
@@ -61,6 +91,7 @@
           {
             "animationType": "visibility",
             "variable": "engine_badshift",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
@@ -69,7 +100,14 @@
           {
             "animationType": "translation",
             "variable": "engine_badshift",
-            "axis": [0.0,0.5,0.0],
+            "axis": [
+              0.0,
+              0.5,
+              0.0
+            ],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0,
             "duration": 20
           }
         ],
@@ -77,10 +115,23 @@
           {
             "animationType": "translation",
             "variable": "speed",
-            "axis": [0.0,0.05,0.0],
-            "offset": 0.2
+            "axis": [
+              0.0,
+              0.05,
+              0.0
+            ],
+            "offset": 0.2,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
-        ]
+        ],
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       },
       {
         "name": "iv_tpp:engine_cranking_4",
@@ -88,6 +139,7 @@
           {
             "animationType": "visibility",
             "variable": "engine_starter",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
@@ -96,7 +148,12 @@
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,0.15,0.0],
+            "axis": [
+              0.0,
+              0.15,
+              0.0
+            ],
+            "offset": 0.0,
             "clampMin": 0.15,
             "clampMax": 0.15
           }
@@ -105,11 +162,24 @@
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,6.0,0.0],
+            "axis": [
+              0.0,
+              6.0,
+              0.0
+            ],
+            "offset": 0.0,
+            "clampMin": 0.0,
             "clampMax": 1.0
           }
         ],
-        "looping": true
+        "looping": true,
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       },
       {
         "name": "iv_tpp:engine_v6_idle",
@@ -117,6 +187,7 @@
           {
             "animationType": "visibility",
             "variable": "engine_powered",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
@@ -125,18 +196,38 @@
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,0.5,0.0],
-            "offset": 0.25
+            "axis": [
+              0.0,
+              0.5,
+              0.0
+            ],
+            "offset": 0.25,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
         ],
         "pitchAnimations": [
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,2.2,0.0]
+            "axis": [
+              0.0,
+              2.2,
+              0.0
+            ],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
         ],
-        "looping": true
+        "looping": true,
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       },
       {
         "name": "iv_tpp:engine_v6_high",
@@ -144,6 +235,7 @@
           {
             "animationType": "visibility",
             "variable": "engine_powered",
+            "offset": 0.0,
             "clampMin": 1.0,
             "clampMax": 1.0
           }
@@ -152,18 +244,38 @@
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,0.7,0.0],
-            "offset": -0.3
+            "axis": [
+              0.0,
+              0.7,
+              0.0
+            ],
+            "offset": -0.3,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           },
           {
             "animationType": "translation",
             "variable": "throttle",
-            "axis": [0.0,0.5,0.0]
+            "axis": [
+              0.0,
+              0.5,
+              0.0
+            ],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           },
           {
             "animationType": "translation",
             "variable": "engine_starting",
-            "axis": [0.0,1.5,0.0],
+            "axis": [
+              0.0,
+              1.5,
+              0.0
+            ],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0,
             "duration": 5,
             "reverseDelay": 10
           }
@@ -172,22 +284,40 @@
           {
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
-            "axis": [0.0,1.1,0.0]
+            "axis": [
+              0.0,
+              1.1,
+              0.0
+            ],
+            "offset": 0.0,
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
         ],
-        "looping": true
+        "looping": true,
+        "minDistance": 0.0,
+        "minDistanceVolume": 0.0,
+        "middleDistance": 0.0,
+        "middleDistanceVolume": 0.0,
+        "maxDistance": 0.0,
+        "maxDistanceVolume": 0.0,
+        "conicalAngle": 0.0
       }
     ],
     "particles": [
       {
         "type": "smoke",
         "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
         "quantity": 1,
+        "hitboxSize": 0.2,
         "color": "000000",
         "activeAnimations": [
           {
             "animationType": "visibility",
             "variable": "engine_temp",
+            "offset": 0.0,
             "clampMin": 115.556,
             "clampMax": 999.0
           }
@@ -196,53 +326,19 @@
       {
         "type": "smoke",
         "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
         "quantity": 1,
-        "scale": 2.5,
+        "scale": 0.5,
+        "hitboxSize": 0.2,
         "color": "000000",
         "activeAnimations": [
           {
             "animationType": "visibility",
             "variable": "engine_temp",
+            "offset": 0.0,
             "clampMin": 121.111,
             "clampMax": 999.0
-          }
-        ]
-      },
-      {
-        "type": "drip",
-        "quantity": 1,
-        "color": "000000",
-        "activeAnimations": [
-          {
-            "animationType": "visibility",
-            "variable": "engine_oilleak",
-            "clampMin": 1.0,
-            "clampMax": 1.0
-          },
-          {
-            "animationType": "visibility",
-            "variable": "cycle_10_20",
-            "clampMin": 1.0,
-            "clampMax": 1.0
-          }
-        ]
-      },
-      {
-        "type": "drip",
-        "quantity": 1,
-        "color": "FF0000",
-        "activeAnimations": [
-          {
-            "animationType": "visibility",
-            "variable": "engine_fuelleak",
-            "clampMin": 1.0,
-            "clampMax": 1.0
-          },
-          {
-            "animationType": "visibility",
-            "variable": "cycle_10_20",
-            "clampMin": 1.0,
-            "clampMax": 1.0
           }
         ]
       }
@@ -253,10 +349,19 @@
     "name": "Trin V-6 Engine, gasoline automatic",
     "health": 100,
     "materialLists": [
-      ["minecraft:dye:12:1","minecraft:piston:0:6","minecraft:iron_ingot:0:12"]
+      [
+        "minecraft:dye:12:1",
+        "minecraft:piston:0:6",
+        "minecraft:iron_ingot:0:12"
+      ]
     ],
     "repairMaterialLists": [
-      ["minecraft:piston:0:6","minecraft:iron_ingot:0:6"]
-    ]
+      [
+        "minecraft:piston:0:6",
+        "minecraft:iron_ingot:0:6"
+      ]
+    ],
+    "radarWidth": 0.0,
+    "radarRange": 0.0
   }
 }
