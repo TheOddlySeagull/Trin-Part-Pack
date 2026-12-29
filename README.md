@@ -88,6 +88,22 @@ CI:
 - To update the shared tools, select a new commit inside `utils` and commit
   the changed submodule pointer in this repository.
 
+## Wheel effects
+
+The road wheel particle and sound definitions are generated using the shared utility:
+
+```sh
+python utils/generate_wheel_effects.py --profile wheel-effects.json "mccore/src/main/resources/assets/iv_tpp/jsondefs/parts/g wheels" "mccore/src/main/resources/assets/iv_tpp/jsondefs/parts/g wheels TXS"
+```
+
+Commit the resulting wheel JSONs so they are available in dev mode and in all
+builds. Only road wheels are generated; the bicycle keeps its own effects.
+The experimental profile references sounds and textures from the MTS Official
+Content Pack (`mtsofficialpack`); **install OCP for this branch's wheel effects
+to work**. No OCP assets are included in Trin itself. Landing impact samples
+are selected by the downward speed at ground contact, with per-wheel volume
+caps and pitch variation.
+
 ## Changelog
 
 See [CHANGELOG.md](./CHANGELOG.md) for version history.

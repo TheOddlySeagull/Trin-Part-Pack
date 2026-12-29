@@ -1,0 +1,54 @@
+{
+  "roadRollingSound": "mtsofficialpack:wheel_roll",
+  "surfaceRollingSounds": {
+    "dirt": "mtsofficialpack:ground_dirt0",
+    "grass": "mtsofficialpack:ground_grass0",
+    "gravel": "mtsofficialpack:ground_gravel",
+    "sand": "mtsofficialpack:ground_sand",
+    "snow": "mtsofficialpack:ground_snow",
+    "ice": "mtsofficialpack:ground_ice",
+    "metal": "mtsofficialpack:ground_metal"
+  },
+  "surfaceSkidSounds": {
+    "dirt": "mtsofficialpack:groundskid_dirt",
+    "grass": "mtsofficialpack:groundskid_grass",
+    "gravel": "mtsofficialpack:groundskid_dirt",
+    "sand": "mtsofficialpack:groundskid_clay",
+    "snow": "mtsofficialpack:groundskid_snow",
+    "ice": "mtsofficialpack:groundskid_ice"
+  },
+  "waterRollingSound": "mtsofficialpack:ground_water",
+  "skidMarkTexture": "mtsofficialpack:textures/bullets/skid3_translucent.png",
+  "rainMarkTexture": "mtsofficialpack:textures/bullets/rainmark_translucent.png",
+  "splashTextures": [
+    "mtsofficialpack:textures/bullets/splash_0.png",
+    "mtsofficialpack:textures/bullets/splash_1.png",
+    "mtsofficialpack:textures/bullets/splash_2.png",
+    "mtsofficialpack:textures/bullets/splash_3.png",
+    "mtsofficialpack:textures/bullets/splash_4.png"
+  ],
+  "landingSounds": {
+    "soft": [
+      "mtsofficialpack:gearimpact_soft"
+    ],
+    "light": [
+      "mtsofficialpack:gearimpact_low1",
+      "mtsofficialpack:gearimpact_low2",
+      "mtsofficialpack:gearimpact_low3",
+      "mtsofficialpack:gearimpact_low4"
+    ],
+    "heavy": [
+      "mtsofficialpack:gearimpact_high1",
+      "mtsofficialpack:gearimpact_high2",
+      "mtsofficialpack:gearimpact_high3",
+      "mtsofficialpack:gearimpact_high4",
+      "mtsofficialpack:gearimpact_high5"
+    ],
+    "severe": [
+      "mtsofficialpack:gearimpact_break1",
+      "mtsofficialpack:gearimpact_break2",
+      "mtsofficialpack:gearimpact_break3",
+      "mtsofficialpack:gearimpact_break4"
+    ]
+  }
+}
