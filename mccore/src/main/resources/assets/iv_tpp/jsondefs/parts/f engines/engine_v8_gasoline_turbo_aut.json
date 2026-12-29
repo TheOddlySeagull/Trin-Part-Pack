@@ -176,25 +176,25 @@
             "animationType": "translation",
             "variable": "engine_rpm_percent_safe",
             "axis": [
-              0.0,
-              0.08,
-              0.0
+              0,
+              0.16,
+              0
             ],
-            "offset": 0.0,
-            "clampMin": 0.0,
-            "clampMax": 0.08
+            "offset": -0.12,
+            "clampMin": 0,
+            "clampMax": 0.04
           },
           {
             "animationType": "translation",
             "variable": "throttle",
             "axis": [
-              0.0,
-              0.04,
-              0.0
+              0,
+              0.22,
+              0
             ],
-            "offset": 0.0,
-            "clampMin": 0.0,
-            "clampMax": 0.04
+            "offset": 0,
+            "clampMin": 0,
+            "clampMax": 0.22
           }
         ],
         "pitchAnimations": [
@@ -231,6 +231,52 @@
         "maxDistance": 0.0,
         "maxDistanceVolume": 0.0,
         "conicalAngle": 0.0
+      },
+      {
+        "name": "iv_tpp:trin_v8_turbo_blowoff",
+        "activeAnimations": [
+          {
+            "animationType": "visibility",
+            "variable": "throttle",
+            "clampMin": 1,
+            "clampMax": 1,
+            "forwardsDelay": 3,
+            "reverseDelay": 6
+          },
+          {
+            "animationType": "visibility",
+            "variable": "throttle",
+            "clampMin": 0,
+            "clampMax": 0.02
+          },
+          {
+            "animationType": "visibility",
+            "variable": "engine_rpm_percent_safe",
+            "clampMin": 0.35,
+            "clampMax": 2
+          },
+          {
+            "animationType": "visibility",
+            "variable": "engine_running",
+            "clampMin": 1,
+            "clampMax": 1
+          }
+        ],
+        "volumeAnimations": [
+          {
+            "animationType": "translation",
+            "variable": "engine_rpm_percent_safe",
+            "axis": [
+              0,
+              0.35,
+              0
+            ],
+            "offset": 0.35,
+            "clampMin": 0.4,
+            "clampMax": 0.65
+          }
+        ],
+        "looping": false
       },
       {
         "name": "iv_tpp:engine_v8_sport_idle",
