@@ -177,25 +177,24 @@
             "variable": "engine_rpm_percent_safe",
             "axis": [
               0.0,
-              0.25,
+              0.08,
               0.0
             ],
             "offset": 0.0,
             "clampMin": 0.0,
-            "clampMax": 0.0
+            "clampMax": 0.08
           },
           {
             "animationType": "translation",
             "variable": "throttle",
             "axis": [
               0.0,
-              0.025,
+              0.04,
               0.0
             ],
             "offset": 0.0,
             "clampMin": 0.0,
-            "clampMax": 0.0,
-            "duration": 5
+            "clampMax": 0.04
           }
         ],
         "pitchAnimations": [
@@ -204,25 +203,24 @@
             "variable": "engine_rpm_percent_safe",
             "axis": [
               0.0,
-              1.55,
+              0.4,
               0.0
             ],
-            "offset": 0.0,
-            "clampMin": 0.0,
-            "clampMax": 0.95
+            "offset": 0.7,
+            "clampMin": 0.7,
+            "clampMax": 1.1
           },
           {
             "animationType": "translation",
             "variable": "throttle",
             "axis": [
               0.0,
-              1.0,
+              0.12,
               0.0
             ],
             "offset": 0.0,
             "clampMin": 0.0,
-            "clampMax": 0.0,
-            "duration": 5
+            "clampMax": 0.12
           }
         ],
         "looping": true,
@@ -251,12 +249,12 @@
             "variable": "engine_rpm_percent_safe",
             "axis": [
               0.0,
-              0.25,
+              -0.42,
               0.0
             ],
-            "offset": 0.25,
-            "clampMin": 0.0,
-            "clampMax": 0.0
+            "offset": 0.62,
+            "clampMin": 0.2,
+            "clampMax": 0.62
           }
         ],
         "pitchAnimations": [
@@ -265,12 +263,12 @@
             "variable": "engine_rpm_percent_safe",
             "axis": [
               0.0,
-              3.2,
+              0.85,
               0.0
             ],
-            "offset": 0.0,
-            "clampMin": 0.0,
-            "clampMax": 0.0
+            "offset": 0.62,
+            "clampMin": 0.62,
+            "clampMax": 1.47
           }
         ],
         "looping": true,
@@ -299,31 +297,31 @@
             "variable": "engine_rpm_percent_safe",
             "axis": [
               0.0,
-              0.7,
+              0.8,
               0.0
             ],
-            "offset": -0.3,
+            "offset": -0.22,
             "clampMin": 0.0,
-            "clampMax": 0.0
+            "clampMax": 0.58
           },
           {
             "animationType": "translation",
             "variable": "throttle",
             "axis": [
               0.0,
-              0.6,
+              0.16,
               0.0
             ],
             "offset": 0.0,
             "clampMin": 0.0,
-            "clampMax": 0.0
+            "clampMax": 0.16
           },
           {
             "animationType": "translation",
             "variable": "engine_starting",
             "axis": [
               0.0,
-              1.5,
+              0.3,
               0.0
             ],
             "offset": 0.0,
@@ -337,7 +335,7 @@
             "variable": "engine_clutch_upshift",
             "axis": [
               0.0,
-              -0.7,
+              -0.35,
               0.0
             ],
             "offset": 0.0,
@@ -352,12 +350,12 @@
             "variable": "engine_rpm_percent_safe",
             "axis": [
               0.0,
-              1.6,
+              0.64,
               0.0
             ],
-            "offset": 0.0,
-            "clampMin": 0.0,
-            "clampMax": 0.0
+            "offset": 0.68,
+            "clampMin": 0.68,
+            "clampMax": 1.32
           }
         ],
         "looping": true,
