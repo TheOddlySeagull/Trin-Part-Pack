@@ -26,5 +26,29 @@
     "mtsofficialpack:textures/bullets/splash_2.png",
     "mtsofficialpack:textures/bullets/splash_3.png",
     "mtsofficialpack:textures/bullets/splash_4.png"
-  ]
+  ],
+  "landingSounds": {
+    "soft": [
+      "mtsofficialpack:gearimpact_soft"
+    ],
+    "light": [
+      "mtsofficialpack:gearimpact_low1",
+      "mtsofficialpack:gearimpact_low2",
+      "mtsofficialpack:gearimpact_low3",
+      "mtsofficialpack:gearimpact_low4"
+    ],
+    "heavy": [
+      "mtsofficialpack:gearimpact_high1",
+      "mtsofficialpack:gearimpact_high2",
+      "mtsofficialpack:gearimpact_high3",
+      "mtsofficialpack:gearimpact_high4",
+      "mtsofficialpack:gearimpact_high5"
+    ],
+    "severe": [
+      "mtsofficialpack:gearimpact_break1",
+      "mtsofficialpack:gearimpact_break2",
+      "mtsofficialpack:gearimpact_break3",
+      "mtsofficialpack:gearimpact_break4"
+    ]
+  }
 }
