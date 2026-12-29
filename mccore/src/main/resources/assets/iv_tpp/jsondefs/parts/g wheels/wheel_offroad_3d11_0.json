@@ -143,13 +143,375 @@
         "duration": 10,
         "scale": 4.0,
         "color": "FFFFFF",
-        "initialVelocity": [0.0,-0.15,0.0],
+        "initialVelocity": [
+          0.0,
+          -0.15,
+          0.0
+        ],
         "activeAnimations": [
           {
             "animationType": "visibility",
             "variable": "ground_isflat",
             "clampMin": 1.0,
             "clampMax": 1.0
+          }
+        ]
+      },
+      {
+        "type": "break",
+        "getBlockPropertiesFromGround": true,
+        "useBlockColor": true,
+        "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
+        "quantity": 1,
+        "duration": 12,
+        "scale": 1.03,
+        "pos": [
+          0.0,
+          -0.2437,
+          0.0
+        ],
+        "initialVelocity": [
+          0.0,
+          0.7,
+          -0.5
+        ],
+        "spreadRandomness": [
+          0.35,
+          0.25,
+          0.25
+        ],
+        "activeAnimations": [
+          {
+            "animationType": "visibility",
+            "variable": "ground_onground",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_isflat",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "speed",
+            "clampMin": 5.0,
+            "clampMax": 65535.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_dirt",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          }
+        ]
+      },
+      {
+        "type": "break",
+        "getBlockPropertiesFromGround": true,
+        "useBlockColor": true,
+        "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
+        "quantity": 1,
+        "duration": 12,
+        "scale": 1.03,
+        "pos": [
+          0.0,
+          -0.2437,
+          0.0
+        ],
+        "initialVelocity": [
+          0.0,
+          0.7,
+          -0.5
+        ],
+        "spreadRandomness": [
+          0.35,
+          0.25,
+          0.25
+        ],
+        "activeAnimations": [
+          {
+            "animationType": "visibility",
+            "variable": "ground_onground",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_isflat",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "speed",
+            "clampMin": 5.0,
+            "clampMax": 65535.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_grass",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          }
+        ]
+      },
+      {
+        "type": "break",
+        "getBlockPropertiesFromGround": true,
+        "useBlockColor": true,
+        "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
+        "quantity": 1,
+        "duration": 12,
+        "scale": 1.03,
+        "pos": [
+          0.0,
+          -0.2437,
+          0.0
+        ],
+        "initialVelocity": [
+          0.0,
+          0.7,
+          -0.5
+        ],
+        "spreadRandomness": [
+          0.35,
+          0.25,
+          0.25
+        ],
+        "activeAnimations": [
+          {
+            "animationType": "visibility",
+            "variable": "ground_onground",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_isflat",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "speed",
+            "clampMin": 5.0,
+            "clampMax": 65535.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_gravel",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          }
+        ]
+      },
+      {
+        "type": "break",
+        "getBlockPropertiesFromGround": true,
+        "useBlockColor": true,
+        "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
+        "quantity": 1,
+        "duration": 12,
+        "scale": 1.03,
+        "pos": [
+          0.0,
+          -0.2437,
+          0.0
+        ],
+        "initialVelocity": [
+          0.0,
+          0.7,
+          -0.5
+        ],
+        "spreadRandomness": [
+          0.35,
+          0.25,
+          0.25
+        ],
+        "activeAnimations": [
+          {
+            "animationType": "visibility",
+            "variable": "ground_onground",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_isflat",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "speed",
+            "clampMin": 5.0,
+            "clampMax": 65535.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_sand",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          }
+        ]
+      },
+      {
+        "type": "break",
+        "getBlockPropertiesFromGround": true,
+        "useBlockColor": true,
+        "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
+        "quantity": 1,
+        "duration": 12,
+        "scale": 1.03,
+        "pos": [
+          0.0,
+          -0.2437,
+          0.0
+        ],
+        "initialVelocity": [
+          0.0,
+          0.7,
+          -0.5
+        ],
+        "spreadRandomness": [
+          0.35,
+          0.25,
+          0.25
+        ],
+        "activeAnimations": [
+          {
+            "animationType": "visibility",
+            "variable": "ground_onground",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_isflat",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "speed",
+            "clampMin": 5.0,
+            "clampMax": 65535.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_snow",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          }
+        ]
+      },
+      {
+        "type": "smoke",
+        "spawnEveryTick": true,
+        "spawningOrientation": "entity",
+        "renderingOrientation": "player",
+        "quantity": 1,
+        "duration": 16,
+        "scale": 1.72,
+        "toScale": 2.75,
+        "color": "D0D0D0",
+        "transparency": 0.55,
+        "fadeOutTransparencyTime": 10,
+        "ignoreCollision": true,
+        "pos": [
+          0.0,
+          -0.2437,
+          0.0
+        ],
+        "initialVelocity": [
+          0.0,
+          0.15,
+          -0.1
+        ],
+        "activeAnimations": [
+          {
+            "animationType": "visibility",
+            "variable": "ground_onground",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_isflat",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "speed",
+            "clampMin": 5.0,
+            "clampMax": 65535.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_skidding",
+            "clampMin": 1.0,
+            "clampMax": 1.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_dirt",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_grass",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_gravel",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_sand",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_snow",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_water",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_lava",
+            "clampMin": 0.0,
+            "clampMax": 0.0
+          },
+          {
+            "animationType": "visibility",
+            "variable": "ground_blockmaterial_ice",
+            "clampMin": 0.0,
+            "clampMax": 0.0
           }
         ]
       }
