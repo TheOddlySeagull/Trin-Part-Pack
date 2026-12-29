@@ -90,16 +90,17 @@ CI:
 
 ## Wheel effects
 
-The road wheel particle definitions are generated using the shared utility:
+The road wheel particle and sound definitions are generated using the shared utility:
 
 ```sh
-python utils/generate_wheel_effects.py "mccore/src/main/resources/assets/iv_tpp/jsondefs/parts/g wheels" "mccore/src/main/resources/assets/iv_tpp/jsondefs/parts/g wheels TXS"
+python utils/generate_wheel_effects.py --profile wheel-effects.json "mccore/src/main/resources/assets/iv_tpp/jsondefs/parts/g wheels" "mccore/src/main/resources/assets/iv_tpp/jsondefs/parts/g wheels TXS"
 ```
 
 Commit the resulting wheel JSONs so they are available in dev mode and in all
 builds. Only road wheels are generated; the bicycle keeps its own effects.
-The first profile uses native IV smoke and block debris only; no extra sounds
-or textures are required.
+The experimental profile references sounds and textures from the MTS Official
+Content Pack (`mtsofficialpack`); **install OCP for this branch's wheel effects
+to work**. No OCP assets are included in Trin itself.
 
 ## Changelog
 
