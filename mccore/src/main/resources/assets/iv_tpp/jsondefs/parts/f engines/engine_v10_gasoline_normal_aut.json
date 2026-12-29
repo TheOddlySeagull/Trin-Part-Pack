@@ -31,6 +31,63 @@
     "superchargerFuelConsumption": 0.4,
     "superchargerEfficiency": 1.0
   },
+  "parts": [
+    {
+      "pos": [
+        -0.32,
+        0.55,
+        0.51
+      ],
+      "allowParentRemoval": true,
+      "maxValue": 1,
+      "types": [
+        "generic_engine_turbo"
+      ],
+      "interactableVariables": [
+        [
+          "parent_bench_status"
+        ]
+      ],
+      "animations": [
+        {
+          "animationType": "visibility",
+          "variable": "parent_bench_status",
+          "clampMin": 1,
+          "clampMax": 1
+        }
+      ]
+    },
+    {
+      "pos": [
+        0.32,
+        0.55,
+        0.74
+      ],
+      "allowParentRemoval": true,
+      "maxValue": 1,
+      "partScale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "types": [
+        "generic_engine_upgrade"
+      ],
+      "interactableVariables": [
+        [
+          "parent_bench_status"
+        ]
+      ],
+      "animations": [
+        {
+          "animationType": "visibility",
+          "variable": "parent_bench_status",
+          "clampMin": 1,
+          "clampMax": 1
+        }
+      ]
+    }
+  ],
   "definitions": [
     {
       "subName": "",
@@ -38,6 +95,47 @@
       "name": "Trin V-10 Engine, gasoline automatic",
       "extraMaterialLists": [
         []
+      ]
+    }
+  ],
+  "variableModifiers": [
+    {
+      "variable": "fuelConsumption",
+      "animations": [
+        {
+          "animationType": "translation",
+          "variable": "generic_engine_upgrade_2",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "offset": 1
+        }
+      ]
+    },
+    {
+      "variable": "superchargerFuelConsumption",
+      "animations": [
+        {
+          "animationType": "translation",
+          "variable": "generic_engine_turbo_power_1",
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "animationType": "translation",
+          "variable": "generic_engine_upgrade_2",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "offset": 1
+        }
       ]
     }
   ],

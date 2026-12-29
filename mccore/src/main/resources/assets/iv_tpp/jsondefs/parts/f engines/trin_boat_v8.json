@@ -30,6 +30,61 @@
       "pos": [0.0,-1.03125,-0.8125],
       "maxValue": 60.0,
       "types": ["propeller"]
+    },
+    {
+      "pos": [
+        -0.28,
+        0.8,
+        -0.71
+      ],
+      "allowParentRemoval": true,
+      "maxValue": 1,
+      "types": [
+        "generic_engine_turbo"
+      ],
+      "interactableVariables": [
+        [
+          "parent_bench_status"
+        ]
+      ],
+      "animations": [
+        {
+          "animationType": "visibility",
+          "variable": "parent_bench_status",
+          "clampMin": 1,
+          "clampMax": 1
+        }
+      ]
+    },
+    {
+      "pos": [
+        0.28,
+        0.8,
+        -0.5
+      ],
+      "allowParentRemoval": true,
+      "maxValue": 1,
+      "partScale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "types": [
+        "generic_engine_upgrade"
+      ],
+      "interactableVariables": [
+        [
+          "parent_bench_status"
+        ]
+      ],
+      "animations": [
+        {
+          "animationType": "visibility",
+          "variable": "parent_bench_status",
+          "clampMin": 1,
+          "clampMax": 1
+        }
+      ]
     }
   ],
   "definitions": [
@@ -79,6 +134,47 @@
       "name": "Trin Outboard V8 Boat Engine (White)",
       "extraMaterialLists": [
         ["minecraft:dye:15:2","minecraft:dye:8:1"]
+      ]
+    }
+  ],
+  "variableModifiers": [
+    {
+      "variable": "fuelConsumption",
+      "animations": [
+        {
+          "animationType": "translation",
+          "variable": "generic_engine_upgrade_2",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "offset": 1
+        }
+      ]
+    },
+    {
+      "variable": "superchargerFuelConsumption",
+      "animations": [
+        {
+          "animationType": "translation",
+          "variable": "generic_engine_turbo_power_1",
+          "axis": [
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "animationType": "translation",
+          "variable": "generic_engine_upgrade_2",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "offset": 1
+        }
       ]
     }
   ],

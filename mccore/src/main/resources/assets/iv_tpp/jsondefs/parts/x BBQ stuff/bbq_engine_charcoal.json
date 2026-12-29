@@ -23,6 +23,38 @@
     "gearRatios": [-3.118,0.0,3.727,2.095,1.345,0.971,0.775],
     "fuelType": "gasoline"
   },
+  "parts": [
+    {
+      "pos": [
+        0,
+        0.36,
+        -0.42
+      ],
+      "allowParentRemoval": true,
+      "maxValue": 1,
+      "partScale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "types": [
+        "generic_engine_upgrade"
+      ],
+      "interactableVariables": [
+        [
+          "parent_bench_status"
+        ]
+      ],
+      "animations": [
+        {
+          "animationType": "visibility",
+          "variable": "parent_bench_status",
+          "clampMin": 1,
+          "clampMax": 1
+        }
+      ]
+    }
+  ],
   "definitions": [
     {
       "subName": "",
@@ -30,6 +62,23 @@
       "name": "BBQ charcoal",
       "extraMaterialLists": [
         []
+      ]
+    }
+  ],
+  "variableModifiers": [
+    {
+      "variable": "fuelConsumption",
+      "animations": [
+        {
+          "animationType": "translation",
+          "variable": "generic_engine_upgrade_1",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "offset": 1
+        }
       ]
     }
   ],

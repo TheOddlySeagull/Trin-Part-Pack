@@ -23,6 +23,38 @@
     "gearRatios": [-4.0,0.0,0.75],
     "fuelType": "electric"
   },
+  "parts": [
+    {
+      "pos": [
+        0,
+        0.39,
+        -0.39
+      ],
+      "allowParentRemoval": true,
+      "maxValue": 1,
+      "partScale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "types": [
+        "generic_engine_upgrade"
+      ],
+      "interactableVariables": [
+        [
+          "parent_bench_status"
+        ]
+      ],
+      "animations": [
+        {
+          "animationType": "visibility",
+          "variable": "parent_bench_status",
+          "clampMin": 1,
+          "clampMax": 1
+        }
+      ]
+    }
+  ],
   "definitions": [
     {
       "subName": "",
@@ -30,6 +62,23 @@
       "name": "BBQ electric resistance",
       "extraMaterialLists": [
         []
+      ]
+    }
+  ],
+  "variableModifiers": [
+    {
+      "variable": "fuelConsumption",
+      "animations": [
+        {
+          "animationType": "translation",
+          "variable": "generic_engine_upgrade_1",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "offset": 1
+        }
       ]
     }
   ],
