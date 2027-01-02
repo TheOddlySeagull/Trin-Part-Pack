@@ -106,7 +106,17 @@
       "name": "Model 2 Trin Seat, Tan",
       "extraMaterialLists": [
         [
-          "mts:iv_tpp.upholstery_pile_beige:0:1"
+          "mts:iv_tpp.upholstery_pile_tan:0:1"
+        ]
+      ]
+    },
+    {
+      "subName": "_tan",
+      "modelName": "trin_seat_2",
+      "name": "Model 2 Trin Seat, Tan",
+      "extraMaterialLists": [
+        [
+          "mts:iv_tpp.upholstery_pile_tan:0:1"
         ]
       ]
     },
